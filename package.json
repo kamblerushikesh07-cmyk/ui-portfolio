@@ -1,0 +1,19 @@
+{
+  "name": "ui-portfolio",
+  "version": "1.0.0",
+  "description": "My First project",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kamblerushikesh07-cmyk/ui-portfolio.git"
+  },
+  "author": "Rushikesh",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/kamblerushikesh07-cmyk/ui-portfolio/issues"
+  },
+  "homepage": "https://github.com/kamblerushikesh07-cmyk/ui-portfolio#readme"
+}
